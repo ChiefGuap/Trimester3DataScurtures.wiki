@@ -2,6 +2,8 @@ Welcome to the Trimester3DataScurtures wiki!
 
 # [Week 0](https://github.com/nighthawkcoders/nighthawk_csa/wiki/Tri-3:-Tech-Talk-0---Data-Structures)
 
+## [Link to Review Ticket for week 0](https://github.com/ChiefGuap/Trimester3DataScurtures/issues/1)
+
 ## Notes and Takeaways
 * Data structures are used to organize data which are more sequences or tables of values rather than a single value
 An example of this is a list of numbers
